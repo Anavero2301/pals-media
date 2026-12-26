@@ -79,6 +79,6 @@
       'Name: ' + name + '\nEmail: ' + email + '\n\n' + message
     );
     window.location.href =
-      'mailto:fpalsmedia@outlook.com?subject=' + subject + '&body=' + body;
+      'mailto:fred@pals-media.nl?subject=' + subject + '&body=' + body;
   });
 })();
